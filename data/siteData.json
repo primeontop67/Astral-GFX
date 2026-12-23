@@ -1,0 +1,284 @@
+{
+  "discord": "https://discord.gg/XZN9NYbtNH",
+  "owners": [
+    {
+      "name": "Prime",
+      "role": "Absolute Owner",
+      "id": "1521385129921220648",
+      "bio": "Co-founder of Astral GFX."
+    },
+    {
+      "name": "Yorichi",
+      "role": "Absolute Owner",
+      "id": "1553627033798582332",
+      "bio": "Co-founder of Astral GFX."
+    }
+  ],
+  "services": [
+    {
+      "title": "Minecraft Server Development",
+      "text": "Server software, plugins, ranks, economy and custom menus."
+    },
+    {
+      "title": "Website Development",
+      "text": "Mobile friendly sites, from one page to custom stores."
+    },
+    {
+      "title": "Custom Discord Bot Development",
+      "text": "Bots built around what your community needs."
+    },
+    {
+      "title": "Discord Server Setup",
+      "text": "Channels, roles, tickets, verification and auto-mod."
+    },
+    {
+      "title": "Graphics & Branding",
+      "text": "Logos and thumbnails."
+    },
+    {
+      "title": "Hosting & VPS Solutions",
+      "text": "Ask us about hosting for your server or bot."
+    },
+    {
+      "title": "Video & Photo Editing",
+      "text": "Edits for your content and announcements."
+    }
+  ],
+  "plans": [
+    {
+      "category": "Discord Setups",
+      "name": "Basic Setup",
+      "price": "50 RS",
+      "type": "One time",
+      "description": "A clean starting server.",
+      "features": [
+        "Channels",
+        "Categories",
+        "Roles"
+      ]
+    },
+    {
+      "category": "Discord Setups",
+      "name": "Standard Setup",
+      "price": "100 RS",
+      "oldPrice": "120 RS",
+      "type": "One time",
+      "description": "Ready for members.",
+      "features": [
+        "Everything in Basic",
+        "Permissions",
+        "Welcome and ticket bots"
+      ],
+      "featured": true
+    },
+    {
+      "category": "Discord Setups",
+      "name": "Premium Setup",
+      "price": "200 RS",
+      "oldPrice": "250 RS",
+      "type": "One time",
+      "description": "The full build.",
+      "features": [
+        "Everything in Standard",
+        "Verification and logs",
+        "Auto-mod",
+        "Custom design"
+      ]
+    },
+    {
+      "category": "Minecraft Setups",
+      "name": "Basic Minecraft",
+      "price": "80 RS",
+      "type": "One time",
+      "description": "Get your server running.",
+      "features": [
+        "Server software",
+        "Essential plugins",
+        "Ranks"
+      ]
+    },
+    {
+      "category": "Minecraft Setups",
+      "name": "Standard Minecraft",
+      "price": "160 RS",
+      "oldPrice": "200 RS",
+      "type": "One time",
+      "description": "Gameplay added.",
+      "features": [
+        "Everything in Basic",
+        "Economy",
+        "Spawn",
+        "Anti-cheat"
+      ],
+      "featured": true
+    },
+    {
+      "category": "Minecraft Setups",
+      "name": "Premium Minecraft",
+      "price": "320 RS",
+      "oldPrice": "400 RS",
+      "type": "One time",
+      "description": "Fully customised.",
+      "features": [
+        "Everything in Standard",
+        "Custom menus",
+        "Crates",
+        "Discord link"
+      ]
+    },
+    {
+      "category": "Web & GFX",
+      "name": "Basic Website",
+      "price": "80 RS",
+      "type": "One time",
+      "description": "Domain and hosting not included.",
+      "features": [
+        "1 page",
+        "Mobile friendly"
+      ]
+    },
+    {
+      "category": "Web & GFX",
+      "name": "Standard Website",
+      "price": "160 RS",
+      "oldPrice": "200 RS",
+      "type": "One time",
+      "description": "Domain and hosting not included.",
+      "features": [
+        "Up to 5 pages",
+        "Contact form",
+        "Discord link"
+      ],
+      "featured": true
+    },
+    {
+      "category": "Web & GFX",
+      "name": "Premium Website",
+      "price": "320 RS",
+      "oldPrice": "400 RS",
+      "type": "One time",
+      "description": "Domain and hosting not included.",
+      "features": [
+        "Custom design",
+        "Store or panel page",
+        "Basic SEO"
+      ]
+    },
+    {
+      "category": "Web & GFX",
+      "name": "Thumbnail",
+      "price": "30 RS",
+      "type": "Per design",
+      "description": "One thumbnail.",
+      "features": [
+        "1 thumbnail"
+      ]
+    },
+    {
+      "category": "Web & GFX",
+      "name": "Logo",
+      "price": "50 RS",
+      "type": "Per design",
+      "description": "One logo.",
+      "features": [
+        "1 logo"
+      ]
+    },
+    {
+      "category": "Web & GFX",
+      "name": "Thumbnail + Logo",
+      "price": "65 RS",
+      "oldPrice": "80 RS",
+      "type": "Combo",
+      "description": "Both together.",
+      "features": [
+        "1 thumbnail",
+        "1 logo"
+      ]
+    },
+    {
+      "category": "Web & GFX",
+      "name": "3 Thumbnails + Logo",
+      "price": "110 RS",
+      "oldPrice": "140 RS",
+      "type": "Combo",
+      "description": "Content pack.",
+      "features": [
+        "3 thumbnails",
+        "1 logo"
+      ]
+    },
+    {
+      "category": "OwO",
+      "name": "1 Million OwO",
+      "price": "26 RS",
+      "type": "One time",
+      "description": "OwO bot currency.",
+      "features": [
+        "1 million OwO"
+      ]
+    },
+    {
+      "category": "OwO",
+      "name": "3 Million OwO",
+      "price": "70 RS",
+      "type": "One time",
+      "description": "OwO bot currency.",
+      "features": [
+        "3 million OwO"
+      ],
+      "oldPrice": "78 RS"
+    },
+    {
+      "category": "OwO",
+      "name": "5 Million OwO",
+      "price": "100 RS",
+      "type": "One time",
+      "description": "OwO bot currency.",
+      "features": [
+        "5 million OwO"
+      ],
+      "oldPrice": "130 RS"
+    },
+    {
+      "category": "Nitro",
+      "name": "1 Month Nitro",
+      "price": "731 RS",
+      "type": "One time",
+      "description": "Nitro on your ID.",
+      "features": [
+        "1 Month of Nitro"
+      ],
+      "oldPrice": "850 RS"
+    },
+    {
+      "category": "Nitro",
+      "name": "3 Months Nitro",
+      "price": "2193 RS",
+      "type": "One time",
+      "description": "Nitro on your ID.",
+      "features": [
+        "3 Months of Nitro"
+      ],
+      "oldPrice": "2550 RS"
+    },
+    {
+      "category": "Nitro",
+      "name": "6 Months Nitro",
+      "price": "4386 RS",
+      "type": "One time",
+      "description": "Nitro on your ID.",
+      "features": [
+        "6 Months of Nitro"
+      ],
+      "oldPrice": "5100 RS"
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Sample logo",
+      "category": "Graphics",
+      "image": "/portfolio/sample.svg"
+    }
+  ]
+}
