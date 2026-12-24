@@ -1,10 +1,25 @@
 @tailwind base;@tailwind components;@tailwind utilities;
-body{@apply bg-bg text-white font-body}
-h1,h2,h3{@apply font-head tracking-tight}
-a:focus-visible,button:focus-visible{outline:2px solid #A78BFA;outline-offset:3px}
+html{scroll-behavior:smooth}
+body{@apply bg-bg text-white font-body;background-image:radial-gradient(ellipse 90% 500px at 70% 0,#3a1d8a66,transparent),radial-gradient(#ffffff26 1px,transparent 1px);background-size:100% 100%,44px 44px}
+h1,h2,h3{@apply font-head}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #FFD37A;outline-offset:3px}
 @layer components{
-.card{@apply rounded-2xl border border-line bg-card p-6 transition hover:border-violet hover:shadow-[0_0_28px_-8px_#8B5CF6]}
-.btn{@apply inline-block rounded-full bg-violet px-5 py-2.5 font-semibold hover:bg-lav}
+.card{@apply rounded-3xl border border-line bg-card/80 p-6 transition hover:border-lav}
+.btn{@apply inline-block rounded-full bg-violet px-5 py-2.5 font-semibold transition hover:bg-lav hover:text-bg}
 .ghost{@apply inline-block rounded-full border border-line px-5 py-2.5 hover:border-lav}
 .grid3{@apply grid gap-5 sm:grid-cols-2 lg:grid-cols-3}
+.field{@apply w-full rounded-xl border border-line bg-bg p-3}
 }
+.orbit{position:relative;width:min(70vw,320px);aspect-ratio:1;margin:auto;display:grid;place-items:center}
+.orbit img{width:55%}
+.orbit i{position:absolute;inset:0;border:1px solid #B9A5FF66;border-radius:50%;animation:spin 18s linear infinite}
+.orbit i::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:#FFD37A;box-shadow:0 0 18px #FFD37A}
+.orbit i+i{inset:12%;animation-duration:11s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.orbit i{animation:none}html{scroll-behavior:auto}}
+.marquee{overflow:hidden}
+.marquee>div{display:flex;width:max-content;animation:float linear infinite}
+.marquee figure{margin-right:1rem}
+.marquee:hover>div{animation-play-state:paused}
+@keyframes float{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee>div{animation:none}}
